@@ -1,0 +1,11 @@
+.env
+.venv/
+.runtime/
+demo.json
+results.json
+replay.json
+__pycache__/
+.cache/
+*.gguf
+output.json
+*.pyc
